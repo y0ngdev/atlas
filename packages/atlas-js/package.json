@@ -12,13 +12,22 @@
       "types": "./dist/index.d.ts"
     }
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "typecheck": "tsc --noEmit",
     "prepublishOnly": "npm run build"
   },
-  "keywords": ["atlas", "maps", "geocoding", "routing", "africa", "maplibre"],
+  "keywords": [
+    "atlas",
+    "maps",
+    "geocoding",
+    "routing",
+    "africa",
+    "maplibre"
+  ],
   "license": "MIT",
   "devDependencies": {
     "typescript": "^5.7.0"
